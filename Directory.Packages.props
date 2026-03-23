@@ -20,7 +20,7 @@
         <PackageVersion Include="Moq" Version="4.20.72" />
 
         <!-- Code Coverage -->
-        <PackageVersion Include="coverlet.collector" Version="8.0.0" />
+        <PackageVersion Include="coverlet.collector" Version="8.0.1" />
 
         <!-- Integration Testing -->
         <PackageVersion Include="Microsoft.EntityFrameworkCore.Sqlite" Version="10.0.5" />
@@ -30,6 +30,6 @@
         <PackageVersion Include="Nerdbank.GitVersioning" Version="3.9.50" />
 
         <!-- Source Link -->
-        <PackageVersion Include="Microsoft.SourceLink.GitHub" Version="10.0.103" />
+        <PackageVersion Include="Microsoft.SourceLink.GitHub" Version="10.0.201" />
     </ItemGroup>
 </Project>
